@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+}
+
+/* Navbar Styling */
+.nav {
+  background-color: #1a3250;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2); 
+  position: fixed;
+  z-index: 1;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navi {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+
+
+.navi li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  width: 50%;
+  
+  transition: color 0.3s ease;
+}
+
+.navi li a:hover {
+  color: #f0c040;
+}
+
+/* Form Container */
+.main {
+  height:100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #ffffff, #f2f2f2);
+}
+
+.img-container {
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+.img-container img {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Form Styling */
+.regform {
+  background-color: rgba(255, 255, 255, 0.655);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  width: 100%;
+
+  max-width: 400px;
+  text-align: center;
+  position: absolute;
+  z-index: 1;
+}
+
+.reg {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: #1a3250;
+}
+
+.box {
+  width: 100%;
+  padding: 12px 10px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.sbmt {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background-color: #1a3250;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.sbmt:hover {
+  background-color: #234d81;
+}
